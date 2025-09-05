@@ -1,0 +1,83 @@
+{
+  "usuarios":[
+    {
+      "id":1,
+      "nombre":"admin",
+      "email":"admin@example.com",
+      "password":"admin123"
+    },
+    {
+      "id":2,
+      "nombre":"user",
+      "email":"user@example.com",
+      "password":"user123"
+    },
+    {
+      "id":3,
+      "nombre":"guest",
+      "email":"guest@example.com",
+      "password":"guest123"
+    }
+  ],
+  "productos":[
+    {
+      "id":1,
+      "nombre":"Producto 1",
+      "precio":100,
+      "descripcion":"Descripción del Producto 1",
+      "img":"imagen1.webp",
+      "stock":10
+    },
+    {
+      "id":2,
+      "nombre":"Producto 2",
+      "precio":200,
+      "descripcion":"Descripción del Producto 2",
+      "img":"imagen2.webp",
+      "stock":10
+    },
+    {
+      "id":3,
+      "nombre":"Producto 3",
+      "precio":300,
+      "descripcion":"Descripción del Producto 3",
+      "img":"imagen3.webp",
+      "stock":5
+    },
+    {
+      "id":4,
+      "nombre":"Producto 4",
+      "precio":400,
+      "descripcion":"Descripción del Producto 4",
+      "img":"imagen4.webp",
+      "stock":10
+    }
+  ],
+  "clientes":[
+    {
+      "id":1,
+      "nombre":"Cliente 1",
+      "telefono":"123456789",
+      "direccion":"Calle Falsa 123",
+      "barrio":"Centro",
+      "ciudad":"Ciudad Ejemplo"
+    },
+    {
+      "id":2,
+      "nombre":"Cliente 2",
+      "telefono":"987654321",
+      "direccion":"Calle Verdadera 456",
+      "barrio":"Norte",
+      "ciudad":"Ciudad Ejemplo"
+    },
+    {
+      "id":3,
+      "nombre":"Cliente 3",
+      "telefono":"456789123",
+      "direccion":"Calle Imaginaria 789",
+      "barrio":"Sur",
+      "ciudad":"Ciudad Ejemplo"
+    }
+  ]
+
+}
